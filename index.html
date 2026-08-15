@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Checkers on an HTML table, with a naive 1D engine and a 2D engine to compare.">
+    <title>Checkers</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%23b3392f'/%3E%3Ccircle cx='8' cy='8' r='4' fill='none' stroke='%23fff' stroke-opacity='.5'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <section class="play">
+            <p id="status" role="status"></p>
+            <table id="board" aria-label="Checkers board"></table>
+            <div class="actions">
+                <button type="button" id="new-game">New game</button>
+                <button type="button" id="undo">Undo</button>
+            </div>
+        </section>
+        <aside>
+            <h1>Checkers</h1>
+            <p>One game, one table, two ways to think about a board. Switch the engine at any time: the game carries on.</p>
+            <fieldset>
+                <legend>Engine</legend>
+                <label><input type="radio" name="engine" value="1D"> 1D <span>64 numbered tiles</span></label>
+                <label><input type="radio" name="engine" value="2D"> 2D <span>Rows and columns</span></label>
+            </fieldset>
+            <p id="explanation"></p>
+            <fieldset>
+                <legend>Opponent</legend>
+                <label><input type="radio" name="opponent" value="0"> Another person</label>
+                <label><input type="radio" name="opponent" value="2"> Easy computer</label>
+                <label><input type="radio" name="opponent" value="4"> Medium computer</label>
+                <label><input type="radio" name="opponent" value="6"> Hard computer</label>
+            </fieldset>
+            <label class="toggle"><input type="checkbox" id="numbers"> Show what the engine calls each square</label>
+            <div class="race">
+                <button type="button" id="race">Race the engines</button>
+                <output id="race-result"></output>
+            </div>
+        </aside>
+    </main>
+    <script type="module" src="src/main.js"></script>
+</body>
+</html>

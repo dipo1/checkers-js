@@ -1,0 +1,17 @@
+{
+  "name": "checkers-js",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Checkers on an HTML table, with a naive 1D engine and a 2D engine to compare.",
+  "type": "module",
+  "scripts": {
+    "start": "node serve.js",
+    "test": "node --test",
+    "benchmark": "node benchmark/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "Dipo Olanipekun",
+  "license": "MIT"
+}

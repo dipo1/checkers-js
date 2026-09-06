@@ -2,6 +2,8 @@
 
 Checkers in plain JavaScript on an HTML `<table>`, with two interchangeable engines: the naive one-dimensional board I started out with, and a two-dimensional one to compare it with. No dependencies and no build step.
 
+**Play it:** https://dipo1.github.io/checkers-js/
+
 - English draughts: compulsory captures, multiple jumps, kings, draws
 - Play against another person or the computer (minimax with alpha-beta pruning)
 - Switch between the engines in the middle of a game, and see what each one calls every square
@@ -9,7 +11,7 @@ Checkers in plain JavaScript on an HTML `<table>`, with two interchangeable engi
 
 ## Why two engines
 
-One of my first JavaScript projects, about 15 years ago, was a board game on a `<table>`. Its cells were numbered 1 to 64, and everything followed from that number. This 2026 rebuild goes back to that idea and puts it next to the usual approach.
+One of my first JavaScript projects, about 15 years ago, was a chess game on a `<table>`. Its cells were numbered 1 to 64, and everything followed from that number. [chess-js](https://github.com/dipo1/chess-js) rebuilds that one. This 2026 rebuild goes back to that idea and puts it next to the usual approach.
 
 | | [1D](src/engine-1d.js) | [2D](src/engine-2d.js) |
 |---|---|---|
